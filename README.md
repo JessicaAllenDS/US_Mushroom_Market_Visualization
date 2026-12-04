@@ -1,4 +1,4 @@
-# U.S. Mushroom Market Visualization (2024)
+<img width="4032" height="586" alt="image" src="https://github.com/user-attachments/assets/dc1f69df-54d6-4763-81c1-2a051051629e" /># U.S. Mushroom Market Visualization (2024)
 
 ## Project Overview
 
@@ -29,3 +29,8 @@ The project includes four visualizations:
 - Pennsylvania also reported the highest mushroom sales at approximately $851 million.
 - Agaricus mushrooms accounted for 87.2% of national production.
 - Wholesale sales reached approximately $1.24 billion, compared with $258.8 million
+
+
+ 
+ AI Assistance:
+Microsoft Copilot was used to assist with project documentation and Python code development. The analysis and visualizations were reviewed and tested before publication.
