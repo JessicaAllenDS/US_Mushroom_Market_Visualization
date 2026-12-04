@@ -1,4 +1,4 @@
-<img width="4032" height="586" alt="image" src="https://github.com/user-attachments/assets/dc1f69df-54d6-4763-81c1-2a051051629e" /># U.S. Mushroom Market Visualization (2024)
+## U.S. Mushroom Market Visualization (2024)
 
 ## Project Overview
 
